@@ -1,0 +1,65 @@
+{
+  "16S": {
+    "multiple": {
+      "Cluster 1": [
+        "Lactobacillus brevis",
+        "Lactobacillus hammesii",
+        "Lactobacillus plantarum",
+        "Lactobacillus sanfranciscensis"
+      ],
+      "Cluster 2": [
+        "Lactobacillus hammesii",
+        "Lactobacillus mindensis",
+        "Lactobacillus sanfranciscensis"
+      ],
+      "Cluster 3": [
+        "Lactobacillus brevis",
+        "Lactobacillus coryniformis",
+        "Lactobacillus frumenti",
+        "Lactobacillus hammesii",
+        "Lactobacillus mindensis",
+        "Lactobacillus plantarum",
+        "Lactobacillus rossiae",
+        "Lactobacillus sakei",
+        "Lactobacillus yonginensis",
+        "Pediococcus parvulus",
+        "Pediococcus pentosaceus"
+      ],
+      "Cluster 4": [
+        "Lactobacillus coryniformis"
+      ]
+    },
+    "unique": {
+      "Cluster 4": [
+        "Leuconostoc lactis"
+      ]
+    }
+  },
+  "ITS": {
+    "multiple": {
+      "Cluster 1": [
+        "Kazachstania barnettii",
+        "Kazachstania humilis"
+      ],
+      "Cluster 2": [
+        "Kazachstania barnettii",
+        "Kazachstania humilis"
+      ],
+      "Cluster 3": [
+        "Kazachstania humilis",
+        "Pichia fermentans"
+      ],
+      "Cluster 4": [
+        "Kazachstania turicensis",
+        "Kazachstania unispora",
+        "Pichia fermentans",
+        "Saccharomyces cerevisiae"
+      ],
+      "Cluster 5": [
+        "Kazachstania humilis",
+        "Saccharomyces cereivisae"
+      ]
+    },
+    "unique": {}
+  }
+}
