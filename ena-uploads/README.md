@@ -12,3 +12,5 @@ This folder documents preparation and submission of HealthFerm raw amplicon sequ
 ## Notes for reuse
 
 The notebooks retain their original code, outputs, terminal-command records, and manual ENA validation notes. They depend on local upload directories, run-specific metadata files, demultiplexed QIIME 2 artifacts, `seq_ids.tsv` mapping files, prepared `study_metadata.tsv`, `sample_metadata.tsv`, and `experiment_metadata.tsv` files, ENA credentials set as environment variables, and a QIIME 2 environment with `q2-ena-uploader`. When rerunning, verify sample-ID normalization, country and collection-date formatting accepted by ENA, target marker metadata, and that FASTQ aliases exactly match ENA sample aliases before submission.
+
+LP5 and LP7 were independent sequencing runs. For samples sequenced in both runs, reads were combined for analysis to increase read depth, but only after denoising, filtering, and cleaning had been completed separately for each run to reduce run-associated biases. All downstream analyses were then performed on the combined LP5/LP7 data.
