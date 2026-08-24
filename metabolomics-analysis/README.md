@@ -17,4 +17,4 @@ The `4_variance_partitioning_*.R` scripts run vegan-based variance partitioning 
 
 ## Notes for reuse
 
-The notebooks and scripts keep the original code, outputs, manual sample-ID notes, and local path assumptions. Before rerunning, verify the LC-MS feature-table version, normalization choice, sample-ID corrections, Europe filtering, metadata block files, WGCNA input tables, and required Python, QIIME 2, scikit-bio, R/vegan, and R/WGCNA dependencies.
+Notebook outputs are included as examples of expected result formats and figure appearance. Before rerunning, verify the LC-MS feature-table version, normalization choice, sample-ID corrections, Europe filtering, metadata block files, WGCNA input tables, local path assumptions, and required Python, QIIME 2, scikit-bio, R/vegan, and R/WGCNA dependencies.

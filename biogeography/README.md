@@ -13,4 +13,4 @@ This folder documents analyses of geographic, seasonal, and substrate-associated
 
 ## Notes for reuse
 
-The notebooks retain their original code, outputs, exploratory branches, and manual interpretation notes. Several cells depend on local paths, QIIME 2 artifacts, intermediate statistics folders, optional Python packages, and manuscript-specific plotting decisions. When rerunning, verify file paths, sample-ID normalization, metadata column names, distance-matrix availability, and which exploratory sections are intended for reproduction versus provenance only.
+Notebook outputs are included as examples of expected result formats and figure appearance. Several cells depend on local paths, QIIME 2 artifacts, intermediate statistics folders, optional Python packages, exploratory branches, manual interpretation notes, and manuscript-specific plotting decisions. When rerunning, verify file paths, sample-ID normalization, metadata column names, distance-matrix availability, and which exploratory sections are intended for reproduction versus provenance only.

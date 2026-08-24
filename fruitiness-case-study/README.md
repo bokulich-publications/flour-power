@@ -18,4 +18,4 @@ The `3_mixOMICS_*.R` scripts run mixOmics fruitiness integrations under differen
 
 ## Notes for reuse
 
-The notebooks and scripts retain their original code, outputs, manual checks, and exploratory branches. Several steps depend on local LP5/LP7 integration paths, QIIME 2 outputs, metadata exports, mixOmics R package setup, metabolomics annotations, KO prediction tables, and manually selected fruitiness thresholds. When rerunning, verify sample-ID normalization, target-label definitions, feature-table versions, covariate choices, and which exploratory sections are intended for reproduction versus provenance only.
+Notebook outputs are included as examples of expected result formats and figure appearance. Several steps depend on local LP5/LP7 integration paths, QIIME 2 outputs, metadata exports, mixOmics R package setup, metabolomics annotations, KO prediction tables, manual checks, exploratory branches, and manually selected fruitiness thresholds. When rerunning, verify sample-ID normalization, target-label definitions, feature-table versions, covariate choices, and which exploratory sections are intended for reproduction versus provenance only.

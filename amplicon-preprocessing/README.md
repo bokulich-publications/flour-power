@@ -11,6 +11,6 @@ This folder documents preprocessing of 16S and ITS amplicon data for the LP5 and
 
 ## Notes for reuse
 
-The notebooks are intentionally procedural and retain their original command outputs and visual checks. Several steps depend on external paths on the HEST cloud, group NAS, local storage volumes, and manual inspection or editing of intermediate metadata tables. When rerunning, verify paths, QIIME 2 environment versions, classifier/reference files, and manually curated exclusion lists before producing final artifacts.
+Notebook outputs are included as examples of expected command outputs, tables, and visual checks. Several steps depend on external paths on the HEST cloud, group NAS, local storage volumes, visual checks, and manual inspection or editing of intermediate metadata tables. When rerunning, verify paths, QIIME 2 environment versions, classifier/reference files, and manually curated exclusion lists before producing final artifacts.
 
 LP5 and LP7 were independent sequencing runs. For samples sequenced in both runs, reads were combined for downstream analysis to increase read depth, but only after denoising, filtering, and cleaning had been completed separately for each run to reduce run-associated biases. All downstream analyses were then performed on the combined LP5/LP7 data.

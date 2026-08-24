@@ -20,4 +20,4 @@ The notebooks were authored with the `qiime2-amplicon-2024.10` Jupyter kernel. C
 
 ## Notes for reuse
 
-The notebooks retain their original code, outputs, manual rerun notes, and local path assumptions. Several steps depend on absolute LP5/LP7 integration paths, report assets being present in expected output folders, taxonomy mapping pickles, translated text embedded in each language notebook, and manually curated sample rerun lists. Before publishing participant-facing reports, verify sample IDs, language assignments, rendered layout, assets, generated PDFs, and the intended Dough-Pro prompt version.
+Notebook outputs are included as examples of expected report formats, tables, and rendered figures. Several steps depend on absolute LP5/LP7 integration paths, report assets being present in expected output folders, taxonomy mapping pickles, translated text embedded in each language notebook, manual rerun notes, and manually curated sample rerun lists. Before publishing participant-facing reports, verify sample IDs, language assignments, rendered layout, assets, generated PDFs, and the intended Dough-Pro prompt version.

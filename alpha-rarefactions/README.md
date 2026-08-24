@@ -11,4 +11,4 @@ This folder documents rarefaction-depth selection and downstream diversity-table
 
 ## Notes for reuse
 
-The notebooks retain their original code, outputs, manual checks, and exploratory downstream sections. Several cells depend on local LP5/LP7 integration paths, QIIME 2 artifacts, SILVA and UNITE reference files, taxonomy mapping tables, optional QIIME plugins, and manually curated naming decisions. When rerunning, verify the selected rarefaction depths, metadata filenames, sample-ID formatting, taxonomy references, and which later exploratory cells are needed for the intended analysis.
+Notebook outputs are included as examples of expected QIIME 2 result formats, tables, and visual checks. Several cells depend on local LP5/LP7 integration paths, QIIME 2 artifacts, SILVA and UNITE reference files, taxonomy mapping tables, optional QIIME plugins, manual checks, exploratory downstream sections, and manually curated naming decisions. When rerunning, verify the selected rarefaction depths, metadata filenames, sample-ID formatting, taxonomy references, and which later exploratory cells are needed for the intended analysis.

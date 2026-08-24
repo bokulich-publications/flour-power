@@ -12,4 +12,4 @@ This folder contains notebooks for the MIND case study, which integrates predict
 
 ## Notes for reuse
 
-The notebooks keep the original code, outputs, manual thresholds, and local path assumptions. Before rerunning, verify the Intelligrate KO/PWY outputs, neuroactive metabolite annotations, merged metadata versions, feature-table paths, taxonomy files, and required Python geospatial, scikit-bio, scikit-learn, and plotting dependencies.
+Notebook outputs are included as examples of expected result formats and figure appearance. Before rerunning, verify the manual thresholds, Intelligrate KO/PWY outputs, neuroactive metabolite annotations, merged metadata versions, feature-table paths, taxonomy files, local path assumptions, and required Python geospatial, scikit-bio, scikit-learn, and plotting dependencies.

@@ -14,4 +14,4 @@ This folder contains workflows for defining and interpreting sourdough community
 
 ## Notes for reuse
 
-The notebooks keep the original code, outputs, selected five-class solution, manual comments, and local path assumptions. Before rerunning, verify the cluster metadata exports, 16S and ITS feature-table versions, metabolomics table paths, ANCOM-BC2/QIIME 2 inputs, and Python geospatial, scikit-bio, scikit-learn, SHAP, and plotting dependencies.
+Notebook outputs are included as examples of expected result formats and figure appearance. Before rerunning, verify the selected five-class solution, cluster metadata exports, 16S and ITS feature-table versions, metabolomics table paths, ANCOM-BC2/QIIME 2 inputs, local path assumptions, and Python geospatial, scikit-bio, scikit-learn, SHAP, and plotting dependencies.
