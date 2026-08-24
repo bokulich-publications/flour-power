@@ -1,0 +1,294 @@
+id	pathway	category_superset_refined_prev
+map00220	Arginine biosynthesis	Amino acid metabolism
+map00250	"Alanine, aspartate and glutamate metabolism"	Amino acid metabolism
+map00260	"Glycine, serine and threonine metabolism"	Amino acid metabolism
+map00270	Cysteine and methionine metabolism	Amino acid metabolism
+map00280	"Valine, leucine and isoleucine degradation"	Drug metabolism/xenobiotics
+map00290	"Valine, leucine and isoleucine biosynthesis"	Amino acid metabolism
+map00300	Lysine biosynthesis	Amino acid metabolism
+map00310	Lysine degradation	Drug metabolism/xenobiotics
+map00330	Arginine and proline metabolism	Amino acid metabolism
+map00340	Histidine metabolism	Amino acid metabolism
+map00350	Tyrosine metabolism	Tryptophan metabolism
+map00360	Phenylalanine metabolism	Tryptophan metabolism
+map00410	beta-Alanine metabolism	Amino acid metabolism
+map00471	D-Glutamine and D-glutamate metabolism	Amino acid metabolism
+map00473	D-Alanine metabolism / D-amino-acid metabolism	Amino acid metabolism
+map00380	Tryptophan metabolism	Tryptophan metabolism
+map00400	"Phenylalanine, tyrosine and tryptophan biosynthesis"	Tryptophan metabolism
+map00253	Tetracycline biosynthesis	Antibiotic resistance/efflux
+map01055	Biosynthesis of vancomycin group antibiotics	Antibiotic resistance/efflux
+map01502	Vancomycin resistance	Antibiotic resistance/efflux
+map00010	Glycolysis / Gluconeogenesis	Energy/central carbon
+map00030	Pentose phosphate pathway	Carbohydrate metabolism
+map00051	Fructose and mannose metabolism	Carbohydrate metabolism
+map00052	Galactose metabolism	Carbohydrate metabolism
+map00500	Starch and sucrose metabolism	Carbohydrate metabolism
+map00510	N-Glycan biosynthesis	Carbohydrate metabolism
+map00511	Other glycan degradation	Drug metabolism/xenobiotics
+map00513	Various types of N-glycan biosynthesis	Carbohydrate metabolism
+map00514	Other types of O-glycan biosynthesis	Carbohydrate metabolism
+map00515	Mannose type O-glycan biosynthesis	Carbohydrate metabolism
+map00540	Lipopolysaccharide biosynthesis	Cell envelope/biogenesis
+map00550	Peptidoglycan biosynthesis	Cell envelope/biogenesis
+map00053	Ascorbate and aldarate metabolism	Carbohydrate metabolism
+map00130	Ubiquinone and other terpenoid-quinone biosynthesis	Cofactors/vitamins
+map00670	One carbon pool by folate	Cofactors/vitamins
+map00730	Thiamine metabolism	Cofactors/vitamins
+map00740	Riboflavin metabolism	Cofactors/vitamins
+map00760	Nicotinate and nicotinamide metabolism	Cofactors/vitamins
+map00770	Pantothenate and CoA biosynthesis	Cofactors/vitamins
+map00780	Biotin metabolism	Cofactors/vitamins
+map00785	Lipoic acid metabolism	Cofactors/vitamins
+map00790	Folate biosynthesis	Cofactors/vitamins
+map00860	Porphyrin metabolism	Cofactors/vitamins
+map03020	RNA polymerase	RNA processing/degradation
+map03030	DNA replication	DNA replication/repair/maintenance
+map03410	Base excision repair	DNA replication/repair/maintenance
+map03430	Mismatch repair	DNA replication/repair/maintenance
+map03440	Homologous recombination	DNA replication/repair/maintenance
+map03420	Nucleotide excision repair	DNA replication/repair/maintenance
+map00982	Drug metabolism - cytochrome P450	Drug metabolism/xenobiotics
+map00983	Drug metabolism - other enzymes	Drug metabolism/xenobiotics
+map01524	Platinum drug resistance	Antibiotic resistance/efflux
+map00020	Citrate cycle (TCA cycle)	Energy/central carbon
+map00620	Pyruvate metabolism	SCFA fermentation
+map00630	Glyoxylate and dicarboxylate metabolism	Energy/central carbon
+map00061	Fatty acid biosynthesis	Lipid metabolism
+map00071	Fatty acid degradation	Lipid metabolism
+map00120	Primary bile acid biosynthesis	Lipid metabolism
+map00121	Secondary bile acid biosynthesis	Lipid metabolism
+map00561	Glycerolipid metabolism	Lipid metabolism
+map00565	Ether lipid metabolism	Lipid metabolism
+map00600	Sphingolipid metabolism	Lipid metabolism
+map01212	Fatty acid metabolism	Lipid metabolism
+map04979	Cholesterol metabolism	Lipid metabolism
+map04071	Sphingolipid signaling pathway	Lipid metabolism
+map02030	Bacterial chemotaxis	Motility/adhesion
+map00230	Purine metabolism	Nucleotide metabolism
+map00240	Pyrimidine metabolism	Nucleotide metabolism
+map00520	Amino sugar and nucleotide sugar metabolism	Nucleotide metabolism
+map03018	RNA degradation	RNA processing/degradation
+map00523	Polyketide sugar unit biosynthesis	Secondary metabolism
+map00940	Phenylpropanoid biosynthesis	Secondary metabolism
+map00941	Flavonoid biosynthesis	Secondary metabolism
+map01053	Biosynthesis of siderophore group nonribosomal peptides	Secondary metabolism
+map01054	Nonribosomal peptide structures	Secondary metabolism
+map01056	Biosynthesis of type II polyketide backbone	Secondary metabolism
+map01057	Biosynthesis of type II polyketide products	Secondary metabolism
+map01220	Degradation of aromatic compounds	Drug metabolism/xenobiotics
+map02020	Two-component system	Signal transduction
+map03320	PPAR signaling pathway	Signal transduction
+map04011	MAPK signaling pathway - yeast	Signal transduction
+map04013	MAPK signaling pathway - fly	Signal transduction
+map04016	MAPK signaling pathway - plant	Signal transduction
+map04020	Calcium signaling pathway	Signal transduction
+map04022	cGMP-PKG signaling pathway	Signal transduction
+map04066	HIF-1 signaling pathway	Signal transduction
+map04068	FoxO signaling pathway	Signal transduction
+map04070	Phosphatidylinositol signaling system	Signal transduction
+map04072	Phospholipase D signaling pathway	Signal transduction
+map04115	p53 signaling pathway	Signal transduction
+map04151	PI3K-Akt signaling pathway	Signal transduction
+map04152	AMPK signaling pathway	Signal transduction
+map04370	VEGF signaling pathway	Signal transduction
+map04371	Apelin signaling pathway	Signal transduction
+map04621	NOD-like receptor signaling pathway	Signal transduction
+map04622	RIG-I-like receptor signaling pathway	Signal transduction
+map04657	IL-17 signaling pathway	Signal transduction
+map04723	Retrograde endocannabinoid signaling	Synaptic pathways
+map04910	Insulin signaling pathway	Signal transduction
+map04915	Estrogen signaling pathway	Signal transduction
+map04917	Prolactin signaling pathway	Signal transduction
+map04919	Thyroid hormone signaling pathway	Signal transduction
+map04920	Adipocytokine signaling pathway	Signal transduction
+map04922	Glucagon signaling pathway	Signal transduction
+map04926	Relaxin signaling pathway	Signal transduction
+map04933	AGE-RAGE signaling pathway in diabetic complications	Signal transduction
+map05120	Epithelial cell signaling in Helicobacter pylori infection	Signal transduction
+map05231	Choline metabolism in cancer	Synaptic pathways
+map03008	Ribosome biogenesis in eukaryotes	Translation/ribosome
+map03010	Ribosome	Translation/ribosome
+map05203	Viral carcinogenesis	Viral processes
+map05416	Viral myocarditis	Viral processes
+map00040	Pentose and glucuronate interconversions	Carbohydrate metabolism
+map00072	Synthesis and degradation of ketone bodies	Drug metabolism/xenobiotics
+map00100	Steroid biosynthesis	Lipid metabolism
+map00140	Steroid hormone biosynthesis	Lipid metabolism
+map00190	Oxidative phosphorylation	Energy/central carbon
+map00195	Photosynthesis	Energy/central carbon
+map00261	Monobactam biosynthesis	Secondary metabolism
+map00281	Geraniol degradation	Drug metabolism/xenobiotics
+map00311	Penicillin and cephalosporin biosynthesis	Secondary metabolism
+map00332	Carbapenem biosynthesis	Secondary metabolism
+map00333	Prodigiosin biosynthesis	Secondary metabolism
+map00361	Chlorocyclohexane and chlorobenzene degradation	Drug metabolism/xenobiotics
+map00362	Benzoate degradation	Drug metabolism/xenobiotics
+map00364	Fluorobenzoate degradation	Drug metabolism/xenobiotics
+map00365	Furfural degradation	Drug metabolism/xenobiotics
+map00401	Novobiocin biosynthesis	Secondary metabolism
+map00404	Staurosporine biosynthesis	Secondary metabolism
+map00405	Phenazine biosynthesis	Secondary metabolism
+map00430	Taurine and hypotaurine metabolism	Amino acid metabolism
+map00440	Phosphonate and phosphinate metabolism	Amino acid metabolism
+map00450	Selenocompound metabolism	Amino acid metabolism
+map00460	Cyanoamino acid metabolism	Amino acid metabolism
+map00472	Other	Other
+map00480	Glutathione metabolism	Amino acid metabolism
+map00521	Streptomycin biosynthesis	Secondary metabolism
+map00524	"Neomycin, kanamycin and gentamicin biosynthesis"	Secondary metabolism
+map00525	Acarbose and validamycin biosynthesis	Secondary metabolism
+map00531	Glycosaminoglycan degradation	Energy/central carbon
+map00562	Inositol phosphate metabolism	Carbohydrate metabolism
+map00564	Glycerophospholipid metabolism	Lipid metabolism
+map00590	Arachidonic acid metabolism	Lipid metabolism
+map00591	Linoleic acid metabolism	Lipid metabolism
+map00592	alpha-Linolenic acid metabolism	Lipid metabolism
+map00603	Glycosphingolipid biosynthesis - globo and isoglobo series	Cell envelope/biogenesis
+map00604	Glycosphingolipid biosynthesis - ganglio series	Cell envelope/biogenesis
+map00621	Dioxin degradation	Drug metabolism/xenobiotics
+map00622	Xylene degradation	Drug metabolism/xenobiotics
+map00623	Toluene degradation	Drug metabolism/xenobiotics
+map00625	Chloroalkane and chloroalkene degradation	Drug metabolism/xenobiotics
+map00626	Naphthalene degradation	Drug metabolism/xenobiotics
+map00627	Aminobenzoate degradation	Drug metabolism/xenobiotics
+map00633	Nitrotoluene degradation	Drug metabolism/xenobiotics
+map00640	Propanoate metabolism	SCFA fermentation
+map00642	Ethylbenzene degradation	Drug metabolism/xenobiotics
+map00643	Styrene degradation	Drug metabolism/xenobiotics
+map00650	Butanoate metabolism	SCFA fermentation
+map00660	C5-Branched dibasic acid metabolism	Amino acid metabolism
+map00680	Methane metabolism	Energy/central carbon
+map00710	Carbon fixation by Calvin cycle	Energy/central carbon
+map00720	Other carbon fixation pathways	Energy/central carbon
+map00750	Vitamin B6 metabolism	Cofactors/vitamins
+map00791	Atrazine degradation	Drug metabolism/xenobiotics
+map00830	Retinol metabolism	Cofactors/vitamins
+map00900	Terpenoid backbone biosynthesis	Lipid metabolism
+map00903	Limonene degradation	Drug metabolism/xenobiotics
+map00906	Carotenoid biosynthesis	Lipid metabolism
+map00908	Zeatin biosynthesis	Secondary metabolism
+map00909	Sesquiterpenoid and triterpenoid biosynthesis	Secondary metabolism
+map00910	Nitrogen metabolism	Energy/central carbon
+map00920	Sulfur metabolism	Energy/central carbon
+map00930	Caprolactam degradation	Drug metabolism/xenobiotics
+map00944	Flavone and flavonol biosynthesis	Secondary metabolism
+map00945	"Stilbenoid, diarylheptanoid and gingerol biosynthesis"	Secondary metabolism
+map00950	Isoquinoline alkaloid biosynthesis	Secondary metabolism
+map00960	"Tropane, piperidine and pyridine alkaloid biosynthesis"	Secondary metabolism
+map00965	Betalain biosynthesis	Secondary metabolism
+map00966	Glucosinolate biosynthesis	Secondary metabolism
+map00970	Aminoacyl-tRNA biosynthesis	Translation/ribosome
+map00980	Metabolism of xenobiotics by cytochrome P450	Drug metabolism/xenobiotics
+map00981	Insect hormone biosynthesis	Lipid metabolism
+map01040	Biosynthesis of unsaturated fatty acids	Lipid metabolism
+map01051	Biosynthesis of ansamycins	Secondary metabolism
+map01059	Biosynthesis of enediyne antibiotics	Secondary metabolism
+map01062	Biosynthesis of terpenoids and steroids	Lipid metabolism
+map01100	Metabolic pathways	Energy/central carbon
+map01110	Biosynthesis of secondary metabolites	Secondary metabolism
+map01120	Microbial metabolism in diverse environments	Energy/central carbon
+map01130	Biosynthesis of antibiotics	Secondary metabolism
+map01200	Carbon metabolism	Energy/central carbon
+map01210	2-Oxocarboxylic acid metabolism	Energy/central carbon
+map01230	Biosynthesis of amino acids	Amino acid metabolism
+map01501	beta-Lactam resistance	Antibiotic resistance/efflux
+map01503	Cationic antimicrobial peptide (CAMP) resistance	Antibiotic resistance/efflux
+map01523	Antifolate resistance	Antibiotic resistance/efflux
+map02010	ABC transporters	Transport
+map02024	Quorum sensing	Signal transduction
+map02025	Biofilm formation - Pseudomonas aeruginosa	Motility/adhesion
+map02026	Biofilm formation - Escherichia coli	Motility/adhesion
+map02040	Flagellar assembly	Motility/adhesion
+map02060	Phosphotransferase system (PTS)	Transport
+map03013	Nucleocytoplasmic transport	Transport
+map03060	Protein export	Transport
+map03070	Bacterial secretion system	Transport
+map03450	Non-homologous end-joining	DNA replication/repair/maintenance
+map04080	Neuroactive ligand-receptor interaction	Signal transduction
+map04112	Cell cycle - Caulobacter	Cell envelope/biogenesis
+map04113	Meiosis - yeast	Cell envelope/biogenesis
+map04122	Sulfur relay system	DNA replication/repair/maintenance
+map04138	Autophagy - yeast	Transport
+map04141	Protein processing in endoplasmic reticulum	Translation/ribosome
+map04142	Lysosome	Transport
+map04146	Peroxisome	Transport
+map04210	Apoptosis	Cell envelope/biogenesis
+map04211	Longevity regulating pathway	Other
+map04212	Longevity regulating pathway - worm	Other
+map04213	Longevity regulating pathway - multiple species	Other
+map04214	Apoptosis - fly	Other
+map04215	Apoptosis - multiple species	Cell envelope/biogenesis
+map04216	Ferroptosis	Other
+map04217	Necroptosis	Other
+map04260	Cardiac muscle contraction	Other
+map04510	Focal adhesion	Motility/adhesion
+map04512	ECM-receptor interaction	Signal transduction
+map04611	Platelet activation	Other
+map04612	Antigen processing and presentation	Other
+map04614	Renin-angiotensin system	Other
+map04626	Plant-pathogen interaction	Defense systems
+map04659	Th17 cell differentiation	Other
+map04666	Fc gamma R-mediated phagocytosis	Other
+map04714	Thermogenesis	Energy/central carbon
+map04724	Glutamatergic synapse	Signal transduction
+map04725	Cholinergic synapse	Synaptic pathways
+map04726	Serotonergic synapse	Synaptic pathways
+map04727	GABAergic synapse	Synaptic pathways
+map04728	Dopaminergic synapse	Synaptic pathways
+map04914	Progesterone-mediated oocyte maturation	Signal transduction
+map04918	Thyroid hormone synthesis	Other
+map04930	Type II diabetes mellitus	Other
+map04931	Insulin resistance	Other
+map04932	Non-alcoholic fatty liver disease	Other
+map04934	Cushing syndrome	Other
+map04940	Type I diabetes mellitus	Other
+map04964	Proximal tubule bicarbonate reclamation	Other
+map04973	Carbohydrate digestion and absorption	Carbohydrate metabolism
+map04974	Protein digestion and absorption	Amino acid metabolism
+map04976	Bile secretion	Energy/central carbon
+map04978	Mineral absorption	Cofactors/vitamins
+map05010	Alzheimer disease	Other
+map05012	Parkinson disease	Other
+map05014	Amyotrophic lateral sclerosis	Other
+map05016	Huntington disease	Other
+map05020	Prion disease	Other
+map05030	Cocaine addiction	Other
+map05031	Amphetamine addiction	Other
+map05034	Alcoholism	Other
+map05100	Bacterial invasion of epithelial cells	Defense systems
+map05110	Vibrio cholerae infection	Defense systems
+map05111	Biofilm formation - Vibrio cholerae	Motility/adhesion
+map05132	Salmonella infection	Defense systems
+map05133	Pertussis	Other
+map05134	Legionellosis	Defense systems
+map05142	Chagas disease	Other
+map05143	African trypanosomiasis	Other
+map05145	Toxoplasmosis	Other
+map05146	Amoebiasis	Defense systems
+map05150	Staphylococcus aureus infection	Defense systems
+map05152	Tuberculosis	Defense systems
+map05161	Hepatitis B	Viral processes
+map05164	Influenza A	Viral processes
+map05165	Human papillomavirus infection	Viral processes
+map05166	Human T-cell leukemia virus 1 infection	Viral processes
+map05167	Kaposi sarcoma-associated herpesvirus infection	Viral processes
+map05168	Herpes simplex virus 1 infection	Viral processes
+map05200	Pathways in cancer	Other
+map05204	Chemical carcinogenesis - DNA adducts	Other
+map05205	Proteoglycans in cancer	Other
+map05206	MicroRNAs in cancer	Other
+map05210	Colorectal cancer	Other
+map05211	Renal cell carcinoma	Other
+map05215	Prostate cancer	Other
+map05219	Bladder cancer	Other
+map05222	Small cell lung cancer	Other
+map05225	Hepatocellular carcinoma	Other
+map05226	Gastric cancer	Other
+map05230	Central carbon metabolism in cancer	Energy/central carbon
+map05340	Primary immunodeficiency	Other
+map05418	Fluid shear stress and atherosclerosis	Other
+map04912	Gonadotropin-releasing hormone (GnRH) signaling	Signal transduction
+map04144	Endocytosis	Transport
+map04014	Ras signaling	Signal transduction
+map04024	cAMP signaling	Signal transduction

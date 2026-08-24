@@ -1,0 +1,294 @@
+id	pathway	category_superset_refined_prev	category_superset_suggested_from_pathway	suggestion_rationale	suggestion_all_rule_hits	flag_mismatch_to_KO_criteria	flag_prev_missing_but_suggested	flag_needs_manual_review	flag_aromaticAA_tryptophan_tyr_phe	flag_aromaticAA_details	flag_synaptic_pathways	flag_synaptic_details
+map00220	Arginine biosynthesis	Amino acid metabolism				False	False	False	False		False	
+map00250	Alanine, aspartate and glutamate metabolism	Amino acid metabolism				False	False	False	False		False	
+map00260	Glycine, serine and threonine metabolism	Amino acid metabolism				False	False	False	False		False	
+map00270	Cysteine and methionine metabolism	Amino acid metabolism				False	False	False	False		False	
+map00280	Valine, leucine and isoleucine degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00290	Valine, leucine and isoleucine biosynthesis	Amino acid metabolism				False	False	False	False		False	
+map00300	Lysine biosynthesis	Amino acid metabolism				False	False	False	False		False	
+map00310	Lysine degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00330	Arginine and proline metabolism	Amino acid metabolism				False	False	False	False		False	
+map00340	Histidine metabolism	Amino acid metabolism				False	False	False	False		False	
+map00350	Tyrosine metabolism	Tryptophan metabolism	Tryptophan metabolism	aromatic AA / neurotransmitter keyword	Tryptophan metabolism	False	False	False	True	tyrosine	False	
+map00360	Phenylalanine metabolism	Tryptophan metabolism	Tryptophan metabolism	aromatic AA / neurotransmitter keyword	Tryptophan metabolism	False	False	False	True	phenylalanine	False	
+map00410	beta-Alanine metabolism	Amino acid metabolism				False	False	False	False		False	
+map00471	D-Glutamine and D-glutamate metabolism	Amino acid metabolism				False	False	False	False		False	
+map00473	D-Alanine metabolism / D-amino-acid metabolism	Amino acid metabolism				False	False	False	False		False	
+map00380	Tryptophan metabolism	Tryptophan metabolism	Tryptophan metabolism	aromatic AA / neurotransmitter keyword	Tryptophan metabolism	False	False	False	True	tryptophan	False	
+map00400	Phenylalanine, tyrosine and tryptophan biosynthesis	Tryptophan metabolism	Tryptophan metabolism	aromatic AA / neurotransmitter keyword	Tryptophan metabolism	False	False	False	True	phenylalanine; tryptophan; tyrosine	False	
+map00253	Tetracycline biosynthesis	Antibiotic resistance/efflux				False	False	False	False		False	
+map01055	Biosynthesis of vancomycin group antibiotics	Antibiotic resistance/efflux				False	False	False	False		False	
+map01502	Vancomycin resistance	Antibiotic resistance/efflux	Antibiotic resistance/efflux	AMR/efflux keyword	Antibiotic resistance/efflux	False	False	False	False		False	
+map00010	Glycolysis / Gluconeogenesis	Energy/central carbon	Energy/central carbon	central carbon/energy keyword	Energy/central carbon	False	False	False	False		False	
+map00030	Pentose phosphate pathway	Carbohydrate metabolism				False	False	False	False		False	
+map00051	Fructose and mannose metabolism	Carbohydrate metabolism				False	False	False	False		False	
+map00052	Galactose metabolism	Carbohydrate metabolism				False	False	False	False		False	
+map00500	Starch and sucrose metabolism	Carbohydrate metabolism				False	False	False	False		False	
+map00510	N-Glycan biosynthesis	Carbohydrate metabolism				False	False	False	False		False	
+map00511	Other glycan degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00513	Various types of N-glycan biosynthesis	Carbohydrate metabolism				False	False	False	False		False	
+map00514	Other types of O-glycan biosynthesis	Carbohydrate metabolism				False	False	False	False		False	
+map00515	Mannose type O-glycan biosynthesis	Carbohydrate metabolism				False	False	False	False		False	
+map00540	Lipopolysaccharide biosynthesis	Cell envelope/biogenesis	Cell envelope/biogenesis	cell envelope keyword	Cell envelope/biogenesis	False	False	False	False		False	
+map00550	Peptidoglycan biosynthesis	Cell envelope/biogenesis	Cell envelope/biogenesis	cell envelope keyword	Cell envelope/biogenesis	False	False	False	False		False	
+map00053	Ascorbate and aldarate metabolism	Carbohydrate metabolism				False	False	False	False		False	
+map00130	Ubiquinone and other terpenoid-quinone biosynthesis	Cofactors/vitamins				False	False	False	False		False	
+map00670	One carbon pool by folate	Cofactors/vitamins	Cofactors/vitamins	cofactor/vitamin keyword	Cofactors/vitamins	False	False	False	False		False	
+map00730	Thiamine metabolism	Cofactors/vitamins				False	False	False	False		False	
+map00740	Riboflavin metabolism	Cofactors/vitamins	Cofactors/vitamins	cofactor/vitamin keyword	Cofactors/vitamins	False	False	False	False		False	
+map00760	Nicotinate and nicotinamide metabolism	Cofactors/vitamins				False	False	False	False		False	
+map00770	Pantothenate and CoA biosynthesis	Cofactors/vitamins				False	False	False	False		False	
+map00780	Biotin metabolism	Cofactors/vitamins	Cofactors/vitamins	cofactor/vitamin keyword	Cofactors/vitamins	False	False	False	False		False	
+map00785	Lipoic acid metabolism	Cofactors/vitamins				False	False	False	False		False	
+map00790	Folate biosynthesis	Cofactors/vitamins	Cofactors/vitamins	cofactor/vitamin keyword	Cofactors/vitamins	False	False	False	False		False	
+map00860	Porphyrin metabolism	Cofactors/vitamins	Cofactors/vitamins	cofactor/vitamin keyword	Cofactors/vitamins	False	False	False	False		False	
+map03020	RNA polymerase	RNA processing/degradation	Transcriptional regulation	transcription/regulation keyword	Transcriptional regulation	True	False	True	False		False	
+map03030	DNA replication	DNA replication/repair/maintenance	DNA replication/repair/maintenance	DNA maintenance keyword	DNA replication/repair/maintenance	False	False	False	False		False	
+map03410	Base excision repair	DNA replication/repair/maintenance	DNA replication/repair/maintenance	DNA maintenance keyword	DNA replication/repair/maintenance	False	False	False	False		False	
+map03430	Mismatch repair	DNA replication/repair/maintenance	DNA replication/repair/maintenance	DNA maintenance keyword	DNA replication/repair/maintenance	False	False	False	False		False	
+map03440	Homologous recombination	DNA replication/repair/maintenance	DNA replication/repair/maintenance	DNA maintenance keyword	DNA replication/repair/maintenance	False	False	False	False		False	
+map03420	Nucleotide excision repair	DNA replication/repair/maintenance	DNA replication/repair/maintenance	DNA maintenance keyword	DNA replication/repair/maintenance; Nucleotide metabolism	False	False	False	False		False	
+map00982	Drug metabolism - cytochrome P450	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00983	Drug metabolism - other enzymes	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map01524	Platinum drug resistance	Antibiotic resistance/efflux	Antibiotic resistance/efflux	AMR/efflux keyword	Antibiotic resistance/efflux	False	False	False	False		False	
+map00020	Citrate cycle (TCA cycle)	Energy/central carbon	Energy/central carbon	central carbon/energy keyword	Energy/central carbon	False	False	False	False		False	
+map00620	Pyruvate metabolism	SCFA fermentation	Energy/central carbon	central carbon/energy keyword	Energy/central carbon	True	False	True	False		False	
+map00630	Glyoxylate and dicarboxylate metabolism	Energy/central carbon				False	False	False	False		False	
+map00061	Fatty acid biosynthesis	Lipid metabolism	Lipid metabolism	lipid keyword	Lipid metabolism	False	False	False	False		False	
+map00071	Fatty acid degradation	Lipid metabolism	Lipid metabolism	lipid keyword	Drug metabolism/xenobiotics; Lipid metabolism	False	False	False	False		False	
+map00120	Primary bile acid biosynthesis	Lipid metabolism				False	False	False	False		False	
+map00121	Secondary bile acid biosynthesis	Lipid metabolism				False	False	False	False		False	
+map00561	Glycerolipid metabolism	Lipid metabolism	Lipid metabolism	lipid keyword	Lipid metabolism	False	False	False	False		False	
+map00565	Ether lipid metabolism	Lipid metabolism	Lipid metabolism	lipid keyword	Lipid metabolism	False	False	False	False		False	
+map00600	Sphingolipid metabolism	Lipid metabolism				False	False	False	False		False	
+map01212	Fatty acid metabolism	Lipid metabolism	Lipid metabolism	lipid keyword	Lipid metabolism	False	False	False	False		False	
+map04979	Cholesterol metabolism	Lipid metabolism				False	False	False	False		False	
+map04071	Sphingolipid signaling pathway	Lipid metabolism				False	False	False	False		False	
+map02030	Bacterial chemotaxis	Motility/adhesion	Signal transduction	signal transduction keyword	Motility/adhesion; Signal transduction	True	False	True	False		False	
+map00230	Purine metabolism	Nucleotide metabolism	Nucleotide metabolism	nucleotide keyword	Nucleotide metabolism	False	False	False	False		False	
+map00240	Pyrimidine metabolism	Nucleotide metabolism	Nucleotide metabolism	nucleotide keyword	Nucleotide metabolism	False	False	False	False		False	
+map00520	Amino sugar and nucleotide sugar metabolism	Nucleotide metabolism	Nucleotide metabolism	nucleotide keyword	Nucleotide metabolism	False	False	False	False		False	
+map03018	RNA degradation	RNA processing/degradation	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	True	False	True	False		False	
+map00523	Polyketide sugar unit biosynthesis	Secondary metabolism	Secondary metabolism	secondary metabolism keyword	Secondary metabolism	False	False	False	False		False	
+map00940	Phenylpropanoid biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00941	Flavonoid biosynthesis	Secondary metabolism				False	False	False	False		False	
+map01053	Biosynthesis of siderophore group nonribosomal peptides	Secondary metabolism				False	False	False	False		False	
+map01054	Nonribosomal peptide structures	Secondary metabolism				False	False	False	False		False	
+map01056	Biosynthesis of type II polyketide backbone	Secondary metabolism	Secondary metabolism	secondary metabolism keyword	Secondary metabolism	False	False	False	False		False	
+map01057	Biosynthesis of type II polyketide products	Secondary metabolism	Secondary metabolism	secondary metabolism keyword	Secondary metabolism	False	False	False	False		False	
+map01220	Degradation of aromatic compounds	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map02020	Two-component system	Signal transduction	Signal transduction	signal transduction keyword	Signal transduction	False	False	False	False		False	
+map03320	PPAR signaling pathway	Signal transduction				False	False	False	False		False	
+map04011	MAPK signaling pathway - yeast	Signal transduction				False	False	False	False		False	
+map04013	MAPK signaling pathway - fly	Signal transduction				False	False	False	False		False	
+map04016	MAPK signaling pathway - plant	Signal transduction				False	False	False	False		False	
+map04020	Calcium signaling pathway	Signal transduction				False	False	False	False		False	
+map04022	cGMP-PKG signaling pathway	Signal transduction				False	False	False	False		False	
+map04066	HIF-1 signaling pathway	Signal transduction				False	False	False	False		False	
+map04068	FoxO signaling pathway	Signal transduction				False	False	False	False		False	
+map04070	Phosphatidylinositol signaling system	Signal transduction				False	False	False	False		False	
+map04072	Phospholipase D signaling pathway	Signal transduction				False	False	False	False		False	
+map04115	p53 signaling pathway	Signal transduction				False	False	False	False		False	
+map04151	PI3K-Akt signaling pathway	Signal transduction				False	False	False	False		False	
+map04152	AMPK signaling pathway	Signal transduction				False	False	False	False		False	
+map04370	VEGF signaling pathway	Signal transduction				False	False	False	False		False	
+map04371	Apelin signaling pathway	Signal transduction				False	False	False	False		False	
+map04621	NOD-like receptor signaling pathway	Signal transduction				False	False	False	False		False	
+map04622	RIG-I-like receptor signaling pathway	Signal transduction				False	False	False	False		False	
+map04657	IL-17 signaling pathway	Signal transduction				False	False	False	False		False	
+map04723	Retrograde endocannabinoid signaling	Synaptic pathways	Synaptic pathways	synaptic pathway keyword	Synaptic pathways	False	False	False	False		True	Retrograde endocannabinoid signaling
+map04910	Insulin signaling pathway	Signal transduction				False	False	False	False		False	
+map04915	Estrogen signaling pathway	Signal transduction				False	False	False	False		False	
+map04917	Prolactin signaling pathway	Signal transduction				False	False	False	False		False	
+map04919	Thyroid hormone signaling pathway	Signal transduction				False	False	False	False		False	
+map04920	Adipocytokine signaling pathway	Signal transduction				False	False	False	False		False	
+map04922	Glucagon signaling pathway	Signal transduction				False	False	False	False		False	
+map04926	Relaxin signaling pathway	Signal transduction				False	False	False	False		False	
+map04933	AGE-RAGE signaling pathway in diabetic complications	Signal transduction				False	False	False	False		False	
+map05120	Epithelial cell signaling in Helicobacter pylori infection	Signal transduction				False	False	False	False		False	
+map05231	Choline metabolism in cancer	Synaptic pathways				False	False	False	False		False	
+map03008	Ribosome biogenesis in eukaryotes	Translation/ribosome				False	False	False	False		False	
+map03010	Ribosome	Translation/ribosome				False	False	False	False		False	
+map05203	Viral carcinogenesis	Viral processes				False	False	False	False		False	
+map05416	Viral myocarditis	Viral processes				False	False	False	False		False	
+map00040	Pentose and glucuronate interconversions	Carbohydrate metabolism				False	False	False	False		False	
+map00072	Synthesis and degradation of ketone bodies	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00100	Steroid biosynthesis	Lipid metabolism				False	False	False	False		False	
+map00140	Steroid hormone biosynthesis	Lipid metabolism				False	False	False	False		False	
+map00190	Oxidative phosphorylation	Energy/central carbon	Energy/central carbon	central carbon/energy keyword	Energy/central carbon	False	False	False	False		False	
+map00195	Photosynthesis	Energy/central carbon				False	False	False	False		False	
+map00261	Monobactam biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00281	Geraniol degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00311	Penicillin and cephalosporin biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00332	Carbapenem biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00333	Prodigiosin biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00361	Chlorocyclohexane and chlorobenzene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00362	Benzoate degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00364	Fluorobenzoate degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00365	Furfural degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00401	Novobiocin biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00404	Staurosporine biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00405	Phenazine biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00430	Taurine and hypotaurine metabolism	Amino acid metabolism				False	False	False	False		False	
+map00440	Phosphonate and phosphinate metabolism	Amino acid metabolism				False	False	False	False		False	
+map00450	Selenocompound metabolism	Amino acid metabolism				False	False	False	False		False	
+map00460	Cyanoamino acid metabolism	Amino acid metabolism				False	False	False	False		False	
+map00472	Other	Other				False	False	False	False		False	
+map00480	Glutathione metabolism	Amino acid metabolism				False	False	False	False		False	
+map00521	Streptomycin biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00524	Neomycin, kanamycin and gentamicin biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00525	Acarbose and validamycin biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00531	Glycosaminoglycan degradation	Energy/central carbon	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	True	False	True	False		False	
+map00562	Inositol phosphate metabolism	Carbohydrate metabolism				False	False	False	False		False	
+map00564	Glycerophospholipid metabolism	Lipid metabolism				False	False	False	False		False	
+map00590	Arachidonic acid metabolism	Lipid metabolism				False	False	False	False		False	
+map00591	Linoleic acid metabolism	Lipid metabolism				False	False	False	False		False	
+map00592	alpha-Linolenic acid metabolism	Lipid metabolism				False	False	False	False		False	
+map00603	Glycosphingolipid biosynthesis - globo and isoglobo series	Cell envelope/biogenesis				False	False	False	False		False	
+map00604	Glycosphingolipid biosynthesis - ganglio series	Cell envelope/biogenesis				False	False	False	False		False	
+map00621	Dioxin degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00622	Xylene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00623	Toluene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00625	Chloroalkane and chloroalkene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00626	Naphthalene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00627	Aminobenzoate degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00633	Nitrotoluene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00640	Propanoate metabolism	SCFA fermentation	SCFA fermentation	SCFA keyword	SCFA fermentation	False	False	False	False		False	
+map00642	Ethylbenzene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00643	Styrene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00650	Butanoate metabolism	SCFA fermentation	SCFA fermentation	SCFA keyword	SCFA fermentation	False	False	False	False		False	
+map00660	C5-Branched dibasic acid metabolism	Amino acid metabolism				False	False	False	False		False	
+map00680	Methane metabolism	Energy/central carbon				False	False	False	False		False	
+map00710	Carbon fixation by Calvin cycle	Energy/central carbon				False	False	False	False		False	
+map00720	Other carbon fixation pathways	Energy/central carbon				False	False	False	False		False	
+map00750	Vitamin B6 metabolism	Cofactors/vitamins	Cofactors/vitamins	cofactor/vitamin keyword	Cofactors/vitamins	False	False	False	False		False	
+map00791	Atrazine degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00830	Retinol metabolism	Cofactors/vitamins				False	False	False	False		False	
+map00900	Terpenoid backbone biosynthesis	Lipid metabolism				False	False	False	False		False	
+map00903	Limonene degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00906	Carotenoid biosynthesis	Lipid metabolism				False	False	False	False		False	
+map00908	Zeatin biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00909	Sesquiterpenoid and triterpenoid biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00910	Nitrogen metabolism	Energy/central carbon				False	False	False	False		False	
+map00920	Sulfur metabolism	Energy/central carbon				False	False	False	False		False	
+map00930	Caprolactam degradation	Drug metabolism/xenobiotics	Drug metabolism/xenobiotics	xenobiotics keyword	Drug metabolism/xenobiotics	False	False	False	False		False	
+map00944	Flavone and flavonol biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00945	Stilbenoid, diarylheptanoid and gingerol biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00950	Isoquinoline alkaloid biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00960	Tropane, piperidine and pyridine alkaloid biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00965	Betalain biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00966	Glucosinolate biosynthesis	Secondary metabolism				False	False	False	False		False	
+map00970	Aminoacyl-tRNA biosynthesis	Translation/ribosome	Translation/ribosome	translation keyword	Translation/ribosome	False	False	False	False		False	
+map00980	Metabolism of xenobiotics by cytochrome P450	Drug metabolism/xenobiotics				False	False	False	False		False	
+map00981	Insect hormone biosynthesis	Lipid metabolism				False	False	False	False		False	
+map01040	Biosynthesis of unsaturated fatty acids	Lipid metabolism				False	False	False	False		False	
+map01051	Biosynthesis of ansamycins	Secondary metabolism				False	False	False	False		False	
+map01059	Biosynthesis of enediyne antibiotics	Secondary metabolism				False	False	False	False		False	
+map01062	Biosynthesis of terpenoids and steroids	Lipid metabolism				False	False	False	False		False	
+map01100	Metabolic pathways	Energy/central carbon				False	False	False	False		False	
+map01110	Biosynthesis of secondary metabolites	Secondary metabolism				False	False	False	False		False	
+map01120	Microbial metabolism in diverse environments	Energy/central carbon				False	False	False	False		False	
+map01130	Biosynthesis of antibiotics	Secondary metabolism				False	False	False	False		False	
+map01200	Carbon metabolism	Energy/central carbon				False	False	False	False		False	
+map01210	2-Oxocarboxylic acid metabolism	Energy/central carbon				False	False	False	False		False	
+map01230	Biosynthesis of amino acids	Amino acid metabolism				False	False	False	False		False	
+map01501	beta-Lactam resistance	Antibiotic resistance/efflux	Antibiotic resistance/efflux	AMR/efflux keyword	Antibiotic resistance/efflux	False	False	False	False		False	
+map01503	Cationic antimicrobial peptide (CAMP) resistance	Antibiotic resistance/efflux	Antibiotic resistance/efflux	AMR/efflux keyword	Antibiotic resistance/efflux	False	False	False	False		False	
+map01523	Antifolate resistance	Antibiotic resistance/efflux	Antibiotic resistance/efflux	AMR/efflux keyword	Antibiotic resistance/efflux	False	False	False	False		False	
+map02010	ABC transporters	Transport	Transport	transport keyword	Transport	False	False	False	False		False	
+map02024	Quorum sensing	Signal transduction	Signal transduction	signal transduction keyword	Signal transduction	False	False	False	False		False	
+map02025	Biofilm formation - Pseudomonas aeruginosa	Motility/adhesion				False	False	False	False		False	
+map02026	Biofilm formation - Escherichia coli	Motility/adhesion				False	False	False	False		False	
+map02040	Flagellar assembly	Motility/adhesion	Motility/adhesion	motility/adhesion keyword	Motility/adhesion	False	False	False	False		False	
+map02060	Phosphotransferase system (PTS)	Transport	Transport	transport keyword	Transport	False	False	False	False		False	
+map03013	Nucleocytoplasmic transport	Transport	Transport	transport keyword	Transport	False	False	False	False		False	
+map03060	Protein export	Transport				False	False	False	False		False	
+map03070	Bacterial secretion system	Transport				False	False	False	False		False	
+map03450	Non-homologous end-joining	DNA replication/repair/maintenance				False	False	False	False		False	
+map04080	Neuroactive ligand-receptor interaction	Signal transduction				False	False	False	False		False	
+map04112	Cell cycle - Caulobacter	Cell envelope/biogenesis				False	False	False	False		False	
+map04113	Meiosis - yeast	Cell envelope/biogenesis				False	False	False	False		False	
+map04122	Sulfur relay system	DNA replication/repair/maintenance				False	False	False	False		False	
+map04138	Autophagy - yeast	Transport				False	False	False	False		False	
+map04141	Protein processing in endoplasmic reticulum	Translation/ribosome				False	False	False	False		False	
+map04142	Lysosome	Transport				False	False	False	False		False	
+map04146	Peroxisome	Transport				False	False	False	False		False	
+map04210	Apoptosis	Cell envelope/biogenesis				False	False	False	False		False	
+map04211	Longevity regulating pathway	Other				False	False	False	False		False	
+map04212	Longevity regulating pathway - worm	Other				False	False	False	False		False	
+map04213	Longevity regulating pathway - multiple species	Other				False	False	False	False		False	
+map04214	Apoptosis - fly	Other				False	False	False	False		False	
+map04215	Apoptosis - multiple species	Cell envelope/biogenesis				False	False	False	False		False	
+map04216	Ferroptosis	Other				False	False	False	False		False	
+map04217	Necroptosis	Other				False	False	False	False		False	
+map04260	Cardiac muscle contraction	Other				False	False	False	False		False	
+map04510	Focal adhesion	Motility/adhesion				False	False	False	False		False	
+map04512	ECM-receptor interaction	Signal transduction				False	False	False	False		False	
+map04611	Platelet activation	Other				False	False	False	False		False	
+map04612	Antigen processing and presentation	Other				False	False	False	False		False	
+map04614	Renin-angiotensin system	Other				False	False	False	False		False	
+map04626	Plant-pathogen interaction	Defense systems				False	False	False	False		False	
+map04659	Th17 cell differentiation	Other				False	False	False	False		False	
+map04666	Fc gamma R-mediated phagocytosis	Other				False	False	False	False		False	
+map04714	Thermogenesis	Energy/central carbon				False	False	False	False		False	
+map04724	Glutamatergic synapse	Signal transduction				False	False	False	False		False	
+map04725	Cholinergic synapse	Synaptic pathways	Synaptic pathways	synaptic pathway keyword	Synaptic pathways	False	False	False	False		True	Cholinergic synapse
+map04726	Serotonergic synapse	Synaptic pathways	Synaptic pathways	synaptic pathway keyword	Synaptic pathways	False	False	False	False		True	Serotonergic synapse
+map04727	GABAergic synapse	Synaptic pathways	Synaptic pathways	synaptic pathway keyword	Synaptic pathways	False	False	False	False		True	GABAergic synapse
+map04728	Dopaminergic synapse	Synaptic pathways	Synaptic pathways	synaptic pathway keyword	Synaptic pathways	False	False	False	False		True	Dopaminergic synapse
+map04914	Progesterone-mediated oocyte maturation	Signal transduction				False	False	False	False		False	
+map04918	Thyroid hormone synthesis	Other				False	False	False	False		False	
+map04930	Type II diabetes mellitus	Other				False	False	False	False		False	
+map04931	Insulin resistance	Other	Antibiotic resistance/efflux	AMR/efflux keyword	Antibiotic resistance/efflux	True	False	True	False		False	
+map04932	Non-alcoholic fatty liver disease	Other				False	False	False	False		False	
+map04934	Cushing syndrome	Other				False	False	False	False		False	
+map04940	Type I diabetes mellitus	Other				False	False	False	False		False	
+map04964	Proximal tubule bicarbonate reclamation	Other				False	False	False	False		False	
+map04973	Carbohydrate digestion and absorption	Carbohydrate metabolism				False	False	False	False		False	
+map04974	Protein digestion and absorption	Amino acid metabolism				False	False	False	False		False	
+map04976	Bile secretion	Energy/central carbon				False	False	False	False		False	
+map04978	Mineral absorption	Cofactors/vitamins				False	False	False	False		False	
+map05010	Alzheimer disease	Other				False	False	False	False		False	
+map05012	Parkinson disease	Other				False	False	False	False		False	
+map05014	Amyotrophic lateral sclerosis	Other				False	False	False	False		False	
+map05016	Huntington disease	Other				False	False	False	False		False	
+map05020	Prion disease	Other				False	False	False	False		False	
+map05030	Cocaine addiction	Other				False	False	False	False		False	
+map05031	Amphetamine addiction	Other				False	False	False	False		False	
+map05034	Alcoholism	Other				False	False	False	False		False	
+map05100	Bacterial invasion of epithelial cells	Defense systems				False	False	False	False		False	
+map05110	Vibrio cholerae infection	Defense systems				False	False	False	False		False	
+map05111	Biofilm formation - Vibrio cholerae	Motility/adhesion				False	False	False	False		False	
+map05132	Salmonella infection	Defense systems				False	False	False	False		False	
+map05133	Pertussis	Other				False	False	False	False		False	
+map05134	Legionellosis	Defense systems				False	False	False	False		False	
+map05142	Chagas disease	Other				False	False	False	False		False	
+map05143	African trypanosomiasis	Other				False	False	False	False		False	
+map05145	Toxoplasmosis	Other				False	False	False	False		False	
+map05146	Amoebiasis	Defense systems				False	False	False	False		False	
+map05150	Staphylococcus aureus infection	Defense systems				False	False	False	False		False	
+map05152	Tuberculosis	Defense systems				False	False	False	False		False	
+map05161	Hepatitis B	Viral processes				False	False	False	False		False	
+map05164	Influenza A	Viral processes				False	False	False	False		False	
+map05165	Human papillomavirus infection	Viral processes				False	False	False	False		False	
+map05166	Human T-cell leukemia virus 1 infection	Viral processes				False	False	False	False		False	
+map05167	Kaposi sarcoma-associated herpesvirus infection	Viral processes				False	False	False	False		False	
+map05168	Herpes simplex virus 1 infection	Viral processes				False	False	False	False		False	
+map05200	Pathways in cancer	Other				False	False	False	False		False	
+map05204	Chemical carcinogenesis - DNA adducts	Other				False	False	False	False		False	
+map05205	Proteoglycans in cancer	Other				False	False	False	False		False	
+map05206	MicroRNAs in cancer	Other				False	False	False	False		False	
+map05210	Colorectal cancer	Other				False	False	False	False		False	
+map05211	Renal cell carcinoma	Other				False	False	False	False		False	
+map05215	Prostate cancer	Other				False	False	False	False		False	
+map05219	Bladder cancer	Other				False	False	False	False		False	
+map05222	Small cell lung cancer	Other				False	False	False	False		False	
+map05225	Hepatocellular carcinoma	Other				False	False	False	False		False	
+map05226	Gastric cancer	Other				False	False	False	False		False	
+map05230	Central carbon metabolism in cancer	Energy/central carbon				False	False	False	False		False	
+map05340	Primary immunodeficiency	Other				False	False	False	False		False	
+map05418	Fluid shear stress and atherosclerosis	Other				False	False	False	False		False	
+map04912	Gonadotropin-releasing hormone (GnRH) signaling	Signal transduction				False	False	False	False		False	
+map04144	Endocytosis	Transport				False	False	False	False		False	
+map04014	Ras signaling	Signal transduction				False	False	False	False		False	
+map04024	cAMP signaling	Signal transduction				False	False	False	False		False	
