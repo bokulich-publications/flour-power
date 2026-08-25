@@ -8,7 +8,7 @@ Analysis notebooks and scripts accompanying a sequencing-efficient hybrid multi-
 - `geodata-retrieval-and-metadata`, `biogeography`: metadata enrichment, environmental/geographic covariates, spatial structure, prediction, and distance-decay analyses.
 - `metabolomics-analysis`, `microbiome-metabolome-correspondence`, `mfa-multiomics-integrations`, `networks`: metabolomics preprocessing/statistics and multi-omics integration across microbial, functional, and metabolite layers.
 - `shotgun-metagenomics-preprocessing`, `weighted-classifiers`, `metagenomics-informed-functional-inference`: shotgun read/contig/MAG preprocessing, shotgun-informed classifier workflows, and validation of metagenomics-informed functional inference.
-- `sourdough-community-types`, `biosynthetic-gene-clusters`, `fruitiness-case-study`, `MIND-case-study`: manuscript case studies on community states, biosynthetic gene clusters, sensory fruitiness, and MIND-related functional profiles.
+- `sourdough-community-types`, `biosynthetic-gene-clusters`, `fruitiness-case-study`, `mind-case-study`: manuscript case studies on community states, biosynthetic gene clusters, sensory fruitiness, and MIND-related functional profiles.
 - `personalized-report-generation`, `ena-uploads`: participant report generation and ENA submission workflows.
 - `superpathway-nlp-classifier`: rule-assisted KO and pathway superpathway annotation.
 
