@@ -1,6 +1,6 @@
 # MIND case study
 
-This folder contains notebooks for the MIND case study, which integrates predicted microbial functions, metabolomics features, metadata, and spatial analyses around tryptophan metabolism, synaptic pathways, and combined MIND scores.
+This folder contains notebooks for the MIND case study, which integrates predicted microbial functions, metabolomics features, metadata, and spatial analyses around tryptophan metabolism, synaptic pathways (short MIND = Microbial Indicators of Neuroactive Derivatives).
 
 ## Notebook flow
 
