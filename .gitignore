@@ -221,3 +221,114 @@ __marimo__/
 .Rhistory
 .RData
 .DS_Store
+
+# Local agent instructions and tooling (all folders)
+AGENT.md
+AGENTS.md
+AGENTS.override.md
+CLAUDE.md
+GEMINI.md
+CODEX.md
+.agents/
+.codex/
+.claude/
+.cursor/
+.gemini/
+.cursorrules
+**/.github/copilot-instructions.md
+**/.github/instructions/
+
+# Custom-PICRUSt2-DB: rules migrated from its former .gitignore
+# Keep database, download, and output exclusions scoped to this subfolder.
+# Big / generated database content
+/Custom-PICRUSt2-DB/**/picrust2_database/
+/Custom-PICRUSt2-DB/**/traits/
+/Custom-PICRUSt2-DB/config/species_list.txt
+/Custom-PICRUSt2-DB/**/docs/
+/Custom-PICRUSt2-DB/config/full_species_list.tsv
+/Custom-PICRUSt2-DB/config/test_species_list.tsv
+
+# Outputs / processed data
+/Custom-PICRUSt2-DB/**/processed/
+/Custom-PICRUSt2-DB/**/output/
+/Custom-PICRUSt2-DB/**/outputs/
+/Custom-PICRUSt2-DB/**/results/
+/Custom-PICRUSt2-DB/**/tmp/
+/Custom-PICRUSt2-DB/**/temp/
+
+# eggNOG temporary directories
+/Custom-PICRUSt2-DB/**/emappertmp_*/
+
+# HPC / slurm logs
+/Custom-PICRUSt2-DB/**/slurm-*.out
+/Custom-PICRUSt2-DB/**/slurm-*.err
+/Custom-PICRUSt2-DB/**/*.out
+/Custom-PICRUSt2-DB/**/*.err
+/Custom-PICRUSt2-DB/**/logs/
+/Custom-PICRUSt2-DB/**/log/
+
+# Python
+/Custom-PICRUSt2-DB/**/__pycache__/
+/Custom-PICRUSt2-DB/**/*.pyc
+/Custom-PICRUSt2-DB/**/.venv/
+/Custom-PICRUSt2-DB/**/venv/
+
+# OS/editor
+/Custom-PICRUSt2-DB/**/.DS_Store
+/Custom-PICRUSt2-DB/**/.vscode/
+/Custom-PICRUSt2-DB/**/.idea/
+
+# Archives / large downloads
+/Custom-PICRUSt2-DB/**/*.gz
+/Custom-PICRUSt2-DB/**/*.zip
+/Custom-PICRUSt2-DB/**/*.tar
+/Custom-PICRUSt2-DB/**/*.tar.gz
+/Custom-PICRUSt2-DB/**/*.tgz
+
+# tutorial-based pipeline outputs
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/00_inputs/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/01_filter/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/01b_output/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/01c_checkm/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/01d_selected/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/03_barrnap/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/04_16s_split/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/05_clustered/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/06_16s_genes/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/07_centroids/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/08_align/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/09_v4/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/09_traits/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/10_tiebreaker/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/11_tree/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/11_tree_noV4selection/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/12_ref/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/12_ref_noV4selection/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/12d_barrnap/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/13_copy_counts/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/14_eggnog/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/15_traits/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/15_validation/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/16_final_data/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/16_test_data/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/16_test2_data/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/17_picrust2_asv/
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/.test_only_marker
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/test_data
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/03_barrnap
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/04_16s_split
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/05_16s_clusters
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/06_16s_genes
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/07_centroids
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/08_align
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/09_v4
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/10_tiebreaker
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/11_tree
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/11_tree_old
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/12_ref
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/13_copy_counts
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/14_eggnog
+/Custom-PICRUSt2-DB/pipelines/tutorial_based/15_validation
+
+# Local publication review notes
+/Custom-PICRUSt2-DB/PUBLICATION.md

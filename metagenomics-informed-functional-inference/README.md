@@ -2,7 +2,7 @@
 
 This folder prepares validation inputs and benchmark figures for `intelligrate.extrapolate`, then explores inferred bacterial functional potential alongside metabolite modules and sourdough community classes. Baselines include standard PICRUSt2 and PICRUSt2 with a sourdough-specific database.
 
-Prediction/evaluation runs use the external [Intelligrate workflow](https://github.com/anninameyer/Intelligrate). The custom database is built separately with [Custom-PICRUSt2-DB](https://github.com/michelleneugebauer/Custom-PICRUSt2-DB); its construction is outside this folder.
+Prediction/evaluation runs use the external [Intelligrate workflow](https://github.com/anninameyer/Intelligrate). The custom-reference baseline is built with the [Custom-PICRUSt2-DB workflow](../Custom-PICRUSt2-DB/README.md) included in this repository; database construction is separate from this folder's validation and downstream analyses.
 
 ## Validation and benchmarking
 
