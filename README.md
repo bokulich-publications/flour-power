@@ -1,25 +1,32 @@
 # flour-power
 
-Analysis notebooks and scripts accompanying a sequencing-efficient hybrid multi-omics framework for human-managed microbial ecosystems. The workflows integrate citizen-science sampling, 16S, ITS, targeted shotgun metagenomics, LC-MS/MS metabolomics, environmental metadata, sensory data, and participant-facing reports to study how environmental information persists through anthropogenic selection and propagates across taxonomic, functional, metabolic, sensory, and biosynthetic layers.
+Analysis notebooks and scripts accompanying *Environmental signatures and anthropogenic selection collectively predict community convergence in serially propagated sourdough microbiomes*.
+
+The HealthFerm workflows integrate citizen-science sampling, 16S and ITS amplicon profiles, targeted shotgun metagenomics, LC-MS/MS metabolomics, environmental metadata, and sensory data to examine community convergence and its taxonomic, functional, metabolic, sensory, and biosynthetic associations.
 
 ## Repository map
 
-- `amplicon-preprocessing`, `alpha-rarefactions`, `alpha-beta-diversity`: 16S/ITS preprocessing, rarefaction-depth selection, diversity statistics, and variance partitioning.
-- `geodata-retrieval-and-metadata`, `biogeography`: metadata enrichment, environmental/geographic covariates, spatial structure, prediction, and distance-decay analyses.
-- `metabolomics-analysis`, `microbiome-metabolome-correspondence`, `mfa-multiomics-integrations`, `networks`: metabolomics preprocessing/statistics and multi-omics integration across microbial, functional, and metabolite layers.
-- `shotgun-metagenomics-preprocessing`, `weighted-classifiers`, `metagenomics-informed-functional-inference`: shotgun read/contig/MAG preprocessing, shotgun-informed classifier workflows, and validation of metagenomics-informed functional inference.
-- `sourdough-community-types`, `biosynthetic-gene-clusters`, `fruitiness-case-study`, `mind-case-study`: manuscript case studies on community states, biosynthetic gene clusters, sensory fruitiness, and MIND-related functional profiles.
-- `personalized-report-generation`, `ena-uploads`: participant report generation and ENA submission workflows.
-- `superpathway-nlp-classifier`: rule-assisted KO and pathway superpathway annotation.
+- [Amplicon preprocessing](amplicon-preprocessing/README.md), [alpha rarefactions](alpha-rarefactions/README.md), and [alpha/beta diversity](alpha-beta-diversity/README.md): 16S/ITS preprocessing, rarefaction-depth selection, diversity statistics, and variance partitioning.
+- [Geodata and metadata](geodata-retrieval-and-metadata/README.md) and [biogeography](biogeography/README.md): metadata enrichment, environmental/geographic covariates, spatial and seasonal structure, prediction, and distance-decay analyses.
+- [Metabolomics](metabolomics-analysis/README.md), [microbiome–metabolome correspondence](microbiome-metabolome-correspondence/README.md), [MFA integration](mfa-multiomics-integrations/README.md), and [networks](networks/README.md): metabolomics preparation/statistics and integration across microbial, functional, and metabolite layers, including WGCNA metabolite modules.
+- Shotgun metagenomics preprocessing: [reads](shotgun-metagenomics-preprocessing/reads/README.md), [contigs](shotgun-metagenomics-preprocessing/contigs/README.md), and [MAGs](shotgun-metagenomics-preprocessing/mags/README.md). Related workflows cover [weighted amplicon classifiers and sample-subset selection](weighted-classifiers/README.md) and [metagenomics-informed functional inference](metagenomics-informed-functional-inference/README.md).
+- [Sourdough community types](sourdough-community-types/README.md), [biosynthetic gene clusters](biosynthetic-gene-clusters/README.md), and [fruitiness](fruitiness-case-study/README.md): community-class discovery and characterization, BGC potential, and sensory case-study analyses.
+- [ENA uploads](ena-uploads/README.md): separate LP5/LP7 raw amplicon submissions and their metadata/receipt workflows.
+- [Superpathway annotation](superpathway-nlp-classifier/README.md): classifier- and rule-assisted KO/pathway categorization and annotation review.
 
-Several workflows use or validate functionality now available in the Intelligrate Python package: <https://github.com/anninameyer/Intelligrate>. Intelligrate provides two main functions:
-  `intelligrate.subset` for diversity-aware subset selection, for example to select representative samples for targeted shotgun sequencing, and `intelligrate.extrapolate` for transferring
-  deeper-analysis results from a profiled subset to the full cohort, such as extrapolating shotgun-derived functional profiles from paired amplicon-shotgun samples to the full amplicon dataset.
+## Intelligrate
+
+Several workflows use or validate the [Intelligrate Python package](https://github.com/anninameyer/Intelligrate), which provides two related workflows:
+
+- `intelligrate.subset`: select representative samples using diversity, metadata balance, and optional geographic information. The original shotgun-subset analysis is documented in [weighted classifiers](weighted-classifiers/README.md).
+- `intelligrate.extrapolate`: learn from paired starting/follow-up profiles in a subset and predict follow-up profiles for the larger cohort, such as shotgun-derived functions from amplicon features. This repository's [functional-inference folder](metagenomics-informed-functional-inference/README.md) prepares validation inputs, compares baselines, and analyzes the resulting predictions; prediction/evaluation runs are handled in the external Intelligrate workflow.
 
 ## Notes
 
-Folder-level READMEs describe the contents of each analysis directory. Notebook outputs are retained to show expected result formats and figure appearance.
+Folder-level READMEs describe the retained files, analysis variants, dependencies, and manual or external handoffs. Notebook numbering groups related stages and does not always define a strict execution order. In particular, the five-class MFA projection and the microbial community-type labels are separate clustering analyses.
+
+Many inputs and output paths refer to the original analysis data tree rather than files bundled here. Check dated tables/artifacts, sample-ID alignment, working directories, environments, and the selected analysis variant before rerunning a workflow. Saved notebook outputs document earlier runs and have been retained; they do not establish that current inputs have been rerun. Functional predictions and BGC projections describe potential, while association analyses do not by themselves establish biological mechanisms.
 
 ## Please cite
 
-Meyer AR et al. Environmental information persists through anthropogenic selection in human-managed microbiomes. DOI: TODO.
+Meyer AR et al. Environmental signatures and anthropogenic selection collectively predict community convergence in serially propagated sourdough microbiomes. DOI: TODO.

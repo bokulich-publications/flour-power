@@ -1,14 +1,30 @@
-# Microbiome-metabolome correspondence
+# Microbiome–metabolome correspondence
 
-This folder contains notebooks that compare microbiome beta-diversity spaces with metabolomics distance spaces, then extend the ITS analysis with fungal trait annotations and enrichment tests.
+These notebooks compare microbial and metabolomics distance/ordination spaces and explore fungal trait composition and taxon associations.
 
-## Contents
+## Notebook map
 
-1. `1_metabolome_microbiome_disparity.ipynb` compares separate 16S, ITS, and metabolomics distance matrices. It computes PCoA ordinations, aligns shared samples, runs Procrustes permutation tests, and summarizes disparity patterns with heatmaps.
-2. `2_metabolome_combined_microbiome_disparity.ipynb` combines 16S and ITS feature tables before comparison with metabolomics. It evaluates both equal bacteria/fungi weighting and CFU-based weighting, then repeats distance, PCoA, Procrustes, and heatmap summaries.
-3. `3_ITS_q2_fungal_traits_diversity.ipynb` links ITS features to q2-fungal-traits metadata. It reannotates feature IDs, summarizes fungal growth forms, clusters samples by growth-form composition, and tests associations with sample metadata.
-4. `4_ITS_q2_fungal_traits_enrichments_no_norm.ipynb` tests fungal growth-form enrichments without additional normalization. It focuses on filamentous fungi and yeasts across country and flour metadata, with follow-up correlations for enriched taxa.
+| Notebook | Inputs and analysis |
+| --- | --- |
+| [1 — Separate microbiome/metabolome spaces](1_metabolome_microbiome_disparity.ipynb) | Loads 16S/ITS ASV, OTU, and k-mer distances for full/fermentation-related subsets plus precomputed metabolomics distances. Runs full-distance Mantel tests, then two-axis PCoA/Procrustes comparisons, exports, heatmaps, and selected overlays. |
+| [2 — Combined microbiome spaces](2_metabolome_combined_microbiome_disparity.ipynb) | Aligns 16S/ITS feature tables, combines blocks using equal or fixed CFU-informed weights, computes combined Jaccard/Bray–Curtis distances, and compares two-axis PCoA spaces with metabolomics using Procrustes tests. |
+| [3 — ITS fungal trait profiles](3_ITS_q2_fungal_traits_diversity.ipynb) | Maps ITS labels to UNITE/OTU IDs, imports existing q2-fungal-traits metadata, summarizes dominance/prevalence and growth-form composition, explores clusters, and tests growth-form associations with sample metadata. Exports the reannotated rarefied table used by notebook 4. |
+| [4 — Taxon associations within growth forms](4_ITS_q2_fungal_traits_enrichments_no_norm.ipynb) | Uses that reannotated ITS table plus taxonomy/traits to compare filamentous fungal and yeast genera/orders across country/flour categories, followed by selected metadata correlations. |
 
-## Notes for reuse
+Notebooks 1 and 2 are alternative correspondence analyses. The fungal-trait branch runs 3 → 4 and consumes an upstream trait export; it does not build the q2-fungal-traits database here.
 
-Notebook outputs are included as examples of expected Procrustes summaries, heatmaps, fungal-trait tables, and enrichment/correlation result formats. Before rerunning, verify paths to QIIME 2 artifacts, metabolomics distance matrices, metadata tables, UNITE taxonomy mappings, q2-fungal-traits metadata, and the `stats/disparity` and `stats/fungal_traits` output directories.
+## Interpreting the comparisons
+
+Notebook 1 uses two-sided Spearman Mantel tests with 9,999 permutations and at least 10 shared samples. BH correction is applied jointly across valid tests from the three assay-pair families. Both correspondence notebooks use the **first two PCoA axes** for Procrustes, aligning each pair on shared IDs after ordination; sample sets can differ between pairs. Lower disparity indicates closer agreement in these reduced spaces. Procrustes tests use 1,000 row permutations and a plus-one p-value correction, without correction across pairs. Their percentile bounds describe the permutation null distribution rather than a confidence interval on observed disparity.
+
+Notebook 2's retained CFU-informed weights are approximately 88% bacterial and 12% fungal, using one fixed recorded constant for all samples. These are analysis weights, not measured biomass fractions. Check the CFU metadata's log base against the implemented `np.exp` calculation; the weighting cell uses a hard-coded ratio rather than the recalculated median. Positive weighting affects abundance distances but can leave Jaccard presence/absence unchanged.
+
+Notebook 3's three growth-form composition clusters are exploratory. Its metadata tests concern CLR growth-form variables, using Pearson correlations/one-way ANOVA with BH correction within each growth-form family. Database traits describe annotated potential phenotypes, rather than directly measured traits.
+
+Despite `no_norm` in notebook 4's filename, it first converts the full ITS table to per-sample relative abundances. Yeast/filamentous subsets keep that denominator, rather than being renormalized within growth form. The helper called `bootstrapped_rank_test` shuffles pooled ranks, preserving group sizes; the country one-versus-rest block uses 1,000 shuffles and requires more than four samples per group. BH correction is applied within each collected test block. Later selected-taxon correlation panels are exploratory follow-ups.
+
+## Reuse
+
+Run cells in order from the original analysis data directory. Required external inputs include QIIME 2 artifacts, metabolomics distance TSVs, CFU/sample metadata, UNITE mappings/taxonomy, and `Landis/ITS/metadata_fungal_traits/metadata.tsv`. Check sample/feature ID normalization, taxonomic rank mappings, missing trait labels, and the retained filtering/weighting choices before interpreting outputs.
+
+Exports use `stats/disparity/`, `stats/fungal_traits/`, `ITS_16S_combined/` (including distance matrices), and `Figs/disparity/` or `Figs/fungal_traits/`. Notebook 3 also writes the reannotated ITS table under the original ITS analysis tree. Ensure these directories exist. Saved tables, counts, and figures describe historical runs and have not been regenerated by the annotation review.
