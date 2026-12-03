@@ -12,7 +12,3 @@ This subfolder documents contig-level length estimation, abundance estimation, t
 6. `4_contig_parsing_bact_fungi.sh` separates contigs into bacterial and fungal FASTA files using Kraken2 taxonomy assignments.
 7. `5_summarize_contig_lengths_from_headers.py` summarizes contig length distributions from FASTA headers.
 8. `6_collate_contigs.sh` collates per-sample contig artifacts into a combined contig artifact.
-
-## Notes for reuse
-
-Notebook outputs are included as examples of expected contig tables, taxonomy summaries, and length diagnostics. Before rerunning, verify nf-moshpit cache keys, read-to-contig alignment maps, Kraken2 report/output locations, taxonomy string patterns for bacteria and fungi, seqkit availability, length thresholds for downstream antiSMASH, and required QIIME 2/MOSH environment.

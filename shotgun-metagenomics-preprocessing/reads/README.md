@@ -11,7 +11,3 @@ This subfolder documents read-level taxonomic classification and abundance estim
 5. `4_read_abundance_estimation.sh` estimates taxonomic abundances from collated Kraken2 reports with Bracken.
 6. `5_fetch_reads_from_cache_to_qza.sh` fetches per-sample read artifacts from cache into QZA files.
 7. `6_combine_read_qzas_into_one_qza.sh` combines per-sample read QZAs into one all-sample read artifact.
-
-## Notes for reuse
-
-Notebook outputs are included as examples of expected cache keys, Kraken2/Bracken outputs, and command logs. Before rerunning, verify the per-sample cache layout, fastp read key naming, Kraken2/Bracken database keys, batch size and `BATCH_ID` settings, output cache paths, and required QIIME 2/MOSH environment.

@@ -19,9 +19,3 @@ Notebook numbering is a reading guide rather than a strict execution order. The 
 The community labels originate from microbial profiles. Beta-diversity separation and microbiome-based class prediction therefore describe the supplied clustering; they are not independent validation of class discovery. The selected five-class solution is documented as an interpretive choice alongside exploratory diagnostics.
 
 Prediction preprocessing includes metadata imputation and encoding before cross-validation; only the feature selector and classifier are fitted within each training fold. SHAP plots and high-value metadata summaries explain the full-data refit, separately from held-out ROC/AUC. McFadden pseudo-R² in the geographic models summarizes log-likelihood fit and is not a percentage of variance explained.
-
-## Notes for reuse
-
-Notebook outputs are retained to show saved results and figure appearance. Paths refer to the original analysis directory and include both relative and absolute local paths; some plotting sections change the working directory. Dated AUC visualizations reload saved files, so their paths identify the run being displayed.
-
-Before rerunning, verify the class-label source, enriched metadata exports, feature-table versions and scales, metabolomics overlap, ANCOM-BC2 inputs, working-directory changes, and output paths. Dependencies include QIIME 2, ANCOM-BC2 through q2-composition, and the Python statistics, scikit-bio, scikit-learn, SHAP, geospatial, and plotting packages imported by the selected notebook. Code cells, saved outputs, and analysis results have not been regenerated during documentation review.

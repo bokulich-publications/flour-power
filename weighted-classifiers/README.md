@@ -18,7 +18,3 @@ Shotgun taxonomy inputs are documented in the preprocessing guides for [reads](.
 
 - `2_get_silva.sh` and `2_get_unite.sh` prepare SILVA and UNITE reference data and train selected weighted or unweighted reference classifiers.
 - `3_classify_kraken2_silva.sh` and `3_classify_kraken2_unite.sh` classify reference sequences with Kraken2 so SILVA/UNITE labels can be aligned with NCBI-style shotgun classifications.
-
-## Notes for reuse
-
-Notebook outputs are included as examples of expected classifier outputs, taxonomic comparison tables, and figure appearance. Before rerunning, verify the selected shotgun sample subset, Intelligrate/package version if using the packaged sample-subselection algorithm, SILVA/UNITE reference versions, Kraken2 database, NCBI taxdump mapping, shotgun read/contig/MAG taxonomy tables, q2-clawback settings, final classifier choices, local artifact paths, and required QIIME 2, q2-moshpit, q2-clawback, scikit-bio, and plotting dependencies.

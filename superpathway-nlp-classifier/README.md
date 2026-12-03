@@ -18,7 +18,3 @@ This folder contains deterministic workflows for assigning KEGG Orthology (KO) e
 ## Method summary
 
 KO superpathway labels are assigned by fixed priority: unambiguous symbol-exact transfer, TF-IDF text classification, ordered keyword/rule overrides, and conservative review flags for low-confidence or empty annotations. Pathway labels are checked with a pathway-name rule set and flagged when suggestions disagree with previous labels. The aromatic amino acid and synaptic pathway flags are added independently and do not change the assigned superpathway label.
-
-## Notes for reuse
-
-Notebook outputs are included as examples of expected classification tables and QC fields. Before rerunning, verify the reference table version, input column names, rule order, confidence and margin thresholds, classifier settings, random seed, and any manual review decisions for flagged rows.

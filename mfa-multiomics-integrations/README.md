@@ -16,9 +16,3 @@ Run the R script before the notebook. Their handoff is the dated CSV collection 
 The retained K-means solution uses five clusters fitted on **Dim.1 and Dim.2**, after an elbow plot for k = 2–10. These clusters describe this MFA projection and are not automatically the community classes used elsewhere. Metadata associations use chi-square tests for categorical variables and Kruskal–Wallis tests for numerical variables, with BH correction within the corresponding result families. Later plotting variants redefine earlier helpers and use selected variable lists.
 
 In the notebook, `group_contrib` contains exported **group coordinates**; `group_contrib_sq` contains exported **variable contributions**. Check the actual table behind each cumulative/contribution plot. Similar group-coordinate curves alone do not establish equal block influence or biological independence. Predicted KO functions also describe inferred potential, rather than measured activity.
-
-## Reuse
-
-The data are external to this folder. Update the original absolute R paths and notebook-relative paths to the same four input tables, annotation files, metadata, and dated R exports. Run notebook cells in order from the original analysis data directory. R dependencies include FactoMineR, factoextra, and ggplot2; Python dependencies are listed in the notebook imports.
-
-Check that `stats/MFA/ASV_collapsed/` and `Figs/MFA/` exist before exports. Saved outputs and the retained five-cluster choice describe the original run and should be reassessed when inputs change.

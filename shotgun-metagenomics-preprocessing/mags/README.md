@@ -13,7 +13,3 @@ This subfolder documents MAG quality filtering, dereplication, taxonomic classif
 7. `8_map_reads_to_mags.sh`, `9_collate_alignment_maps_mags.sh`, `9.1_collate_alignment_maps_mags2.sh`, and `10_mag_abundance_estimation.sh` map reads to dereplicated MAGs, collate alignment maps, and estimate MAG abundance.
 8. `11_MAG_eggnog_annotation_extractions.ipynb` explores BUSCO and eggNOG outputs and extracts KEGG module, KO, pathway, BRITE, and CAZyme annotations.
 9. `12_make_MAG_eggnog_functional_feature_tables.ipynb` combines MAG abundance with MAG-level functional annotations to create sample-level KO, pathway, and CAZyme feature tables.
-
-## Notes for reuse
-
-Notebook outputs are included as examples of expected BUSCO summaries, MAG filtering checks, eggNOG exports, and functional feature-table formats. Before rerunning, verify MAG cache keys, BUSCO lineages and thresholds, dereplication similarity threshold, Kraken2 database, read cache layout, MAG index keys, read-to-MAG map collation settings, eggNOG annotation artifacts, and required QIIME 2/MOSH, sourmash, BUSCO, and Python dependencies.

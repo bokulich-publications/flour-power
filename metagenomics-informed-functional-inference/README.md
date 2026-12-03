@@ -41,9 +41,3 @@ In both diversity notebooks, richness uses a `1e-6` cutoff, while Shannon/evenne
 These are alternative analyses, not successive pipeline steps. Each joins functional profiles with annotated log-metabolites and class metadata, calculates overall/within-class/class-adjusted rank correlations, and applies BH correction separately for each scope. The retained minimum is only three complete samples and three unique values; inspect sample counts and uncertainty in small classes. Lollipop plots can fall back to nominal hits when no FDR-significant hits exist, and forest intervals use an approximate Fisher-z calculation.
 
 Start these notebooks with a fresh kernel: preexisting DataFrames take precedence over configured file paths. Aromatic variants share `stats/aromatic_pathway_metabolite/`; polyol variants share `stats/polyol_pathway_metabolite/`. Some filenames overlap, and many figures are saved under `OUT` despite the separate `OUT_FIG` directory. Preserve variant-specific results before rerunning siblings.
-
-## Reuse
-
-Paths refer to the original analysis data tree and local Intelligrate checkout, rather than data bundled in this folder. Check working directories, dated filenames, sample-ID normalization, exact functional labels, and annotation versions. The preparation notebooks record `qiime2-moshpit-2025.4`; PICRUSt2/Colab/Euler stages use their own environments. Downstream analysis requires the scientific Python/QIIME 2 packages imported in each notebook.
-
-Saved outputs record historical runs and are not evidence that current inputs have been rerun. Predicted abundances and MAG-derived gene-content estimates describe functional potential; correlations do not establish expression, metabolite production, or flux.
